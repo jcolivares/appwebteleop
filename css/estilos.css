@@ -1,0 +1,11 @@
+/*
+Mi primera hoja de estilos en CSS
+*/
+
+/*selector de ids*/
+#encabezado {
+    /*border: 1px solid black;
+    border: 10px dotted rgb(0,0,0);*/
+    background: black;
+    border: 10px dotted rgb(255, 255, 255);
+}
